@@ -361,6 +361,9 @@
     </footer>
 
     <!-- Resource Preview Modal -->
+    <div id="modal-pdf-viewer-wrap" class="hidden mb-4 rounded-2xl overflow-hidden border border-slate-200 bg-slate-100">
+    <iframe id="modal-pdf-iframe" src="" title="PDF Preview" class="w-full h-80 sm:h-96"></iframe>
+</div>
     <div id="resource-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-900/60 backdrop-blur-sm">
         <div class="bg-white rounded-3xl shadow-2xl max-w-lg w-full overflow-hidden border border-slate-200">
             <div class="bg-brand-800 text-white px-6 py-4 flex items-center justify-between">
@@ -380,6 +383,9 @@
                 <div id="modal-preview-box" class="rounded-2xl bg-slate-50 border border-slate-200 p-4 text-sm text-slate-700 leading-relaxed mb-5"></div>
                 <div class="p-3.5 rounded-xl bg-accent-50 border border-accent-200 text-xs text-accent-900 flex items-start gap-2.5">
                     <i class="fa-solid fa-circle-info text-accent-600 mt-0.5 text-sm"></i>
+                    <div id="modal-pdf-viewer-wrap" class="hidden mb-4 rounded-2xl overflow-hidden border border-slate-200 bg-slate-100">
+    <iframe id="modal-pdf-iframe" src="" title="PDF Preview" class="w-full h-80 sm:h-96"></iframe>
+</div>
                     <span id="modal-teacher-tip"></span>
                 </div>
             </div>
@@ -908,14 +914,61 @@
             const title = document.getElementById('modal-type-title');
             const preview = document.getElementById('modal-preview-box');
             const actionText = document.getElementById('modal-action-text');
+            const pdfWrap = document.getElementById('modal-pdf-viewer-wrap');
+const pdfIframe = document.getElementById('modal-pdf-iframe');
+const actionLink = document.getElementById('modal-action-link');
+const resourceUrl = (ch && ch[type]) ? ch[type].trim() : '';
 
-            if (type === 'pdf') {
-                icon.className = "fa-solid fa-file-pdf text-rose-400 text-xl";
-                title.textContent = currentMedium === 'hi' ? "नोट्स (PDF) पूर्वावलोकन" : "Notes (PDF) Preview";
-                preview.textContent = currentMedium === 'hi'
-                    ? "इस अध्याय के सरल हस्तलिखित/डिजिटल नोट्स, मुख्य परिभाषाएँ और महत्वपूर्ण सूत्र PDF रूप में तैयार हैं।"
-                    : "Concise chapter notes, key definitions, and important formulas ready in PDF format.";
-                actionText.textContent = currentMedium === 'hi' ? "PDF खोलें" : "Open PDF";
+if (type === 'pdf') {
+    icon.className = "fa-solid fa-file-pdf text-rose-400 text-xl";
+    title.textContent = currentMedium === 'hi' ? "नोट्स (PDF) पूर्वावलोकन" : "Notes (PDF) Preview";
+    preview.textContent = resourceUrl
+        ? (currentMedium === 'hi' ? `PDF तैयार है (${resourceUrl})।` : `PDF is ready (${resourceUrl}).`)
+        : (currentMedium === 'hi' ? "इस अध्याय के नोट्स PDF अभी अपलोड नहीं हुए हैं।" : "PDF notes are not linked yet.");
+    actionText.textContent = resourceUrl
+        ? (currentMedium === 'hi' ? "PDF खोलें" : "Open PDF")
+        : (currentMedium === 'hi' ? "जल्द आ रहा है" : "Coming Soon");
+} else if (type === 'sol') {
+    icon.className = "fa-solid fa-book-open-reader text-emerald-400 text-xl";
+    title.textContent = currentMedium === 'hi' ? "अध्याय-वार हल (Solutions)" : "Chapter Solutions";
+    preview.textContent = resourceUrl
+        ? (currentMedium === 'hi' ? "इस अध्याय के हल उपलब्ध हैं।" : "Solutions are available.")
+        : (currentMedium === 'hi' ? "NCERT प्रश्नावली के हल जल्द ही जोड़े जाएंगे।" : "Solutions coming soon.");
+    actionText.textContent = resourceUrl
+        ? (currentMedium === 'hi' ? "हल देखें" : "View Solutions")
+        : (currentMedium === 'hi' ? "जल्द आ रहा है" : "Coming Soon");
+} else {
+    icon.className = "fa-solid fa-circle-play text-accent-400 text-xl";
+    title.textContent = currentMedium === 'hi' ? "वीडियो क्लास" : "Video Lesson";
+    preview.textContent = resourceUrl
+        ? (currentMedium === 'hi' ? "वीडियो लेक्चर लिंक तैयार है।" : "Video link is ready.")
+        : (currentMedium === 'hi' ? "वीडियो लिंक जल्द ही जोड़ा जाएगा।" : "Video coming soon.");
+    actionText.textContent = resourceUrl
+        ? (currentMedium === 'hi' ? "वीडियो चलाएं" : "Play Video")
+        : (currentMedium === 'hi' ? "जल्द आ रहा है" : "Coming Soon");
+}
+
+if (pdfWrap && pdfIframe) {
+    if (type === 'pdf' && resourceUrl) {
+        pdfIframe.src = resourceUrl;
+        pdfWrap.classList.remove('hidden');
+    } else {
+        pdfIframe.src = '';
+        pdfWrap.classList.add('hidden');
+    }
+}
+
+if (actionLink) {
+    if (resourceUrl) {
+        actionLink.href = resourceUrl;
+        actionLink.classList.remove('opacity-50', 'pointer-events-none');
+    } else {
+        actionLink.href = '#classes';
+        actionLink.classList.add('opacity-50', 'pointer-events-none');
+    }
+}
+
+           
             } else if (type === 'sol') {
                 icon.className = "fa-solid fa-book-open-reader text-emerald-400 text-xl";
                 title.textContent = currentMedium === 'hi' ? "अध्याय-वार हल (Solutions)" : "Chapter Solutions";
