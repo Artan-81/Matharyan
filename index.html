@@ -101,7 +101,7 @@
         </div>
     </header>
 
-    <!-- 2. Hero Section with Prominent Medium Switcher & Quick Stats -->
+    <!-- 2. Hero Section -->
     <section id="home" class="relative overflow-hidden bg-gradient-to-br from-brand-900 via-brand-800 to-blue-700 text-white">
         <div class="absolute -top-24 -right-24 w-80 h-80 rounded-full bg-accent-500/20 blur-3xl pointer-events-none"></div>
         <div class="absolute -bottom-24 -left-24 w-80 h-80 rounded-full bg-blue-400/20 blur-3xl pointer-events-none"></div>
@@ -121,7 +121,7 @@
                     कक्षा 6 से 10 के सभी 5 विषयों (गणित, विज्ञान, सामाजिक विज्ञान, हिंदी और अंग्रेज़ी) के सरल नोट्स (PDF), अध्याय-वार हल और वीडियो क्लासेस।
                 </p>
 
-                <!-- Prominent Medium Switcher Card -->
+                <!-- Medium Switcher -->
                 <div class="bg-white/10 backdrop-blur-md border border-white/20 rounded-3xl p-4 sm:p-5 mb-8 max-w-xl mx-auto">
                     <p data-i18n="choose_medium_label" class="text-xs sm:text-sm font-bold text-accent-100 uppercase tracking-wider mb-3">
                         अपना माध्यम चुनें / Choose Your Medium
@@ -145,7 +145,7 @@
                     </a>
                 </div>
 
-                <!-- Hero Classroom & Students Photo Collage (Replaces removed stat boxes & Meet Mentor button) -->
+                <!-- Hero Classroom Collage -->
                 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4 max-w-5xl mx-auto">
                     <div class="group relative aspect-[4/3] rounded-2xl overflow-hidden border-2 border-white/25 bg-brand-900 shadow-lg">
                         <img src="WhatsApp Image 2025-09-29 at 21.12.46_8ef310be.jpg" alt="Aryan Classroom" onerror="this.src='https://placehold.co/600x450/1e3a8a/fb923c?text=Aryan+Classroom'" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
@@ -185,10 +185,8 @@
             </p>
         </div>
 
-        <!-- Class Selector Cards -->
         <div id="class-selector" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3 sm:gap-4 mb-8"></div>
 
-        <!-- Active Class & Subject Panel -->
         <div class="bg-white rounded-3xl shadow-sm border border-slate-200 p-5 sm:p-8">
             <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 mb-6 pb-6 border-b border-slate-200">
                 <div>
@@ -199,26 +197,21 @@
                     <h3 id="active-class-title" class="text-xl sm:text-2xl font-extrabold text-slate-900">कक्षा 10 — गणित</h3>
                 </div>
 
-                <!-- Search Bar -->
                 <div class="relative w-full lg:w-72">
                     <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-400"></i>
                     <input id="chapter-search" type="search" placeholder="अध्याय का नाम या नंबर खोजें..." class="w-full pl-10 pr-4 py-2.5 rounded-xl border border-slate-300 text-sm focus:ring-2 focus:ring-brand-500 focus:outline-none">
                 </div>
             </div>
 
-            <!-- Subject Tabs -->
             <div id="subject-tabs" class="flex items-center gap-2 overflow-x-auto pb-2 mb-6"></div>
-
-            <!-- Chapter List -->
             <div id="chapter-list" class="space-y-3"></div>
         </div>
     </section>
 
-    <!-- 5. Dedicated 'About the Mentor — Aryan' Section -->
+    <!-- 5. Mentor Section -->
     <section id="mentor" class="bg-gradient-to-b from-blue-50/70 to-white border-y border-blue-100 py-14 sm:py-20">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="bg-white rounded-3xl shadow-sm border border-brand-100 overflow-hidden grid grid-cols-1 lg:grid-cols-12">
-                <!-- Featured Mentor Portrait (Blue Box) -->
                 <div class="lg:col-span-5 relative bg-brand-900 min-h-[320px] sm:min-h-[400px]">
                     <img
                         src="aryan post card size.jpg"
@@ -232,7 +225,6 @@
                     </div>
                 </div>
 
-                <!-- Mentor Bio & Education -->
                 <div class="lg:col-span-7 p-6 sm:p-10 flex flex-col justify-center">
                     <span class="inline-flex items-center gap-1.5 self-start px-3 py-1 rounded-full bg-brand-100 text-brand-800 text-xs font-bold mb-3">
                         <i class="fa-solid fa-user-graduate"></i>
@@ -271,7 +263,7 @@
         </div>
     </section>
 
-    <!-- 6. Students Gallery & Classroom Moments (4 Labeled Photos) -->
+    <!-- 6. Students Gallery -->
     <section id="students" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20">
         <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
             <div>
@@ -304,7 +296,7 @@
         </div>
     </section>
 
-    <!-- Interactive Ask a Doubt Form -->
+    <!-- Ask a Doubt Form -->
     <section id="contact" class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20">
         <div class="text-center mb-10">
             <h2 data-i18n="contact_title" class="text-2xl sm:text-4xl font-extrabold text-brand-900">सवाल पूछें या अध्याय का अनुरोध करें</h2>
@@ -347,25 +339,20 @@
         </div>
     </section>
 
-    <!-- 8. Clean Footer -->
+    <!-- 8. Footer -->
     <footer class="bg-brand-900 text-blue-100 py-10 border-t border-brand-800">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
             <div>
                 <div class="text-xl font-extrabold text-white tracking-tight">MATHARYAN</div>
                 <p data-i18n="footer_sub" class="text-xs sm:text-sm text-blue-300 mt-1">कक्षा 6 से 10 (हिंदी एवं अंग्रेज़ी माध्यम) • Mentored by Aryan (DTU)</p>
             </div>
-            <div class="text-xs sm:text-sm text-blue-300">
-                © 2026 MATHARYAN. All rights reserved.
-            </div>
+            <div class="text-xs sm:text-sm text-blue-300">© 2026 MATHARYAN. All rights reserved.</div>
         </div>
     </footer>
 
-    <!-- Resource Preview Modal -->
-    <div id="modal-pdf-viewer-wrap" class="hidden mb-4 rounded-2xl overflow-hidden border border-slate-200 bg-slate-100">
-    <iframe id="modal-pdf-iframe" src="" title="PDF Preview" class="w-full h-80 sm:h-96"></iframe>
-</div>
+    <!-- Resource Preview Modal (Single clean PDF iframe + unique IDs) -->
     <div id="resource-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-900/60 backdrop-blur-sm">
-        <div class="bg-white rounded-3xl shadow-2xl max-w-lg w-full overflow-hidden border border-slate-200">
+        <div class="bg-white rounded-3xl shadow-2xl max-w-2xl w-full overflow-hidden border border-slate-200">
             <div class="bg-brand-800 text-white px-6 py-4 flex items-center justify-between">
                 <div class="flex items-center gap-2.5">
                     <i id="modal-icon" class="fa-solid fa-file-pdf text-accent-400 text-xl"></i>
@@ -375,683 +362,13 @@
                     <i class="fa-solid fa-xmark"></i>
                 </button>
             </div>
-            <div class="p-6">
+            <div class="p-6 max-h-[78vh] overflow-y-auto">
                 <div class="mb-4">
                     <span id="modal-class-badge" class="inline-block px-2.5 py-0.5 rounded bg-brand-100 text-brand-800 text-xs font-bold mb-1.5"></span>
                     <h4 id="modal-chapter-title" class="text-lg font-extrabold text-slate-900"></h4>
                 </div>
-                <div id="modal-preview-box" class="rounded-2xl bg-slate-50 border border-slate-200 p-4 text-sm text-slate-700 leading-relaxed mb-5"></div>
-                <div class="p-3.5 rounded-xl bg-accent-50 border border-accent-200 text-xs text-accent-900 flex items-start gap-2.5">
-                    <i class="fa-solid fa-circle-info text-accent-600 mt-0.5 text-sm"></i>
-                    <div id="modal-pdf-viewer-wrap" class="hidden mb-4 rounded-2xl overflow-hidden border border-slate-200 bg-slate-100">
-    <iframe id="modal-pdf-iframe" src="" title="PDF Preview" class="w-full h-80 sm:h-96"></iframe>
-</div>
-                    <span id="modal-teacher-tip"></span>
+                <div id="modal-preview-box" class="rounded-2xl bg-slate-50 border border-slate-200 p-4 text-sm text-slate-700 leading-relaxed mb-4"></div>
+                <div id="modal-pdf-viewer-wrap" class="hidden mb-4 rounded-2xl overflow-hidden border border-slate-200 bg-slate-100">
+                    <iframe id="modal-pdf-iframe" src="" title="PDF Preview" class="w-full h-80 sm:h-96"></iframe>
                 </div>
-            </div>
-            <div class="bg-slate-50 border-t border-slate-200 px-6 py-4 flex items-center justify-end gap-3">
-                <button id="modal-ok-btn" data-i18n="btn_close" class="px-5 py-2.5 rounded-xl bg-slate-200 hover:bg-slate-300 text-slate-800 font-bold text-sm transition-colors">बंद करें</button>
-                <a id="modal-action-link" href="#classes" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-xl bg-brand-700 hover:bg-brand-800 text-white font-bold text-sm transition-colors inline-flex items-center gap-2">
-                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                    <span id="modal-action-text">खोलें</span>
-                </a>
-            </div>
-        </div>
-    </div>
-
-    <!-- Add Photo Modal -->
-    <div id="add-photo-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-900/60 backdrop-blur-sm">
-        <div class="bg-white rounded-3xl shadow-2xl max-w-md w-full overflow-hidden border border-slate-200">
-            <div class="bg-brand-800 text-white px-6 py-4 flex items-center justify-between">
-                <h3 data-i18n="add_modal_title" class="font-extrabold text-base sm:text-lg">
-                    <i class="fa-solid fa-camera text-accent-400 mr-2"></i>नई फोटो जोड़ें
-                </h3>
-                <button id="add-photo-close" type="button" class="w-8 h-8 rounded-full bg-white/15 hover:bg-white/25 flex items-center justify-center">
-                    <i class="fa-solid fa-xmark"></i>
-                </button>
-            </div>
-            <form id="add-photo-form" class="p-6 space-y-4">
-                <div>
-                    <label data-i18n="ph_title_label" class="block text-xs font-bold text-slate-700 mb-1">शीर्षक / Title *</label>
-                    <input id="new-ph-title" type="text" required placeholder="e.g., Doubt Solving Batch" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:ring-2 focus:ring-brand-500 focus:outline-none">
-                </div>
-                <div>
-                    <label data-i18n="ph_sub_label" class="block text-xs font-bold text-slate-700 mb-1">विवरण / Subtitle *</label>
-                    <input id="new-ph-sub" type="text" required placeholder="e.g., Class 10 Board Revision" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:ring-2 focus:ring-brand-500 focus:outline-none">
-                </div>
-                <div>
-                    <label data-i18n="ph_file_label" class="block text-xs font-bold text-slate-700 mb-1">डिवाइस से फोटो चुनें *</label>
-                    <input id="new-ph-file" type="file" accept="image/*" required class="w-full text-xs text-slate-600 file:mr-3 file:py-2 file:px-3 file:rounded-lg file:border-0 file:bg-brand-50 file:text-brand-700 file:font-bold hover:file:bg-brand-100">
-                </div>
-                <div class="pt-2 flex justify-end gap-2">
-                    <button id="add-photo-cancel" type="button" data-i18n="btn_cancel" class="px-4 py-2.5 rounded-xl bg-slate-200 hover:bg-slate-300 text-slate-800 font-bold text-sm">रद्द करें</button>
-                    <button type="submit" data-i18n="btn_add_gallery" class="px-5 py-2.5 rounded-xl bg-accent-500 hover:bg-accent-600 text-white font-bold text-sm">गैलरी में जोड़ें</button>
-                </div>
-            </form>
-        </div>
-    </div>
-
-    <script>
-        let currentMedium = 'hi';
-        let currentClass = 10;
-        let currentSubject = 'maths';
-        let searchQuery = '';
-
-        const i18n = {
-            hi: {
-                nav_subtitle: "कक्षा 6 से 10 • हिंदी एवं अंग्रेज़ी",
-                nav_classes: "कक्षाएं",
-                nav_mentor: "मेंटर परिचय",
-                nav_students: "छात्र गैलरी",
-                nav_ask: "सवाल पूछें",
-                hero_badge: "100% निःशुल्क • हिंदी एवं अंग्रेज़ी माध्यम (कक्षा 6 से 10)",
-                hero_title: 'किताबें न मिलने की चिंता छोड़ें — <span class="text-accent-400">MATHARYAN</span> के साथ आगे बढ़ें!',
-                hero_desc: "कक्षा 6 से 10 के सभी 5 विषयों (गणित, विज्ञान, सामाजिक विज्ञान, हिंदी और अंग्रेज़ी) के सरल नोट्स (PDF), अध्याय-वार हल और वीडियो क्लासेस।",
-                choose_medium_label: "अपना माध्यम चुनें / Choose Your Medium",
-                hero_cta_classes: "अपनी कक्षा चुनें",
-                hero_cta_mentor: "मेंटर से मिलें (आर्यन)",
-                box_classroom: "आर्यन क्लासरूम",
-                box_studying: "छात्र अध्ययन",
-                box_doubt: "डाउट सेशन",
-                box_achievers: "अचीवर्स ग्रुप",
-                stat_classes: "कक्षाएं उपलब्ध",
-                stat_subjects: "प्रमुख विषय",
-                stat_scores: "मेंटर (X व XII अंक)",
-                stat_dtu: "इलेक्ट्रिकल इंजीनियरिंग",
-                notice_heading: "सूचना पट्ट",
-                notice_sub: "नया अपडेट",
-                notice_text: "कक्षा 6 से 10 के सभी 5 विषयों (गणित, विज्ञान, सामाजिक विज्ञान, हिंदी और अंग्रेज़ी) के अपडेटेड नोट्स (PDF), हल और वीडियो लिंक अब हिंदी और अंग्रेज़ी दोनों माध्यमों में उपलब्ध हैं!",
-                classes_title: "अपनी कक्षा और विषय चुनें",
-                classes_subtitle: "कक्षा 6 से 10 के सभी 5 विषयों के अध्याय-वार नोट्स, हल और वीडियो देखें।",
-                search_placeholder: "अध्याय का नाम या नंबर खोजें...",
-                no_chapters: "इस खोज से कोई अध्याय नहीं मिला।",
-                btn_pdf: "नोट्स (PDF)",
-                btn_sol: "हल",
-                btn_video: "वीडियो",
-                mentor_role: "संस्थापक एवं मेंटर • MATHARYAN",
-                mentor_badge: "मेंटर के बारे में — आर्यन",
-                mentor_title: "आर्यन — DTU छात्र एवं शिक्षक",
-                mentor_bio: "आर्यन दिल्ली टेक्नोलॉजिकल यूनिवर्सिटी (DTU) से इलेक्ट्रिकल इंजीनियरिंग की पढ़ाई कर रहे हैं। वे हिंदी और अंग्रेज़ी दोनों माध्यमों में कक्षा 6 से 10 के छात्रों का मार्गदर्शन करते हैं ताकि हर छात्र को सरल, सटीक और निःशुल्क अध्ययन सामग्री मिल सके।",
-                edu_dtu_title: "Delhi Technological University (DTU)",
-                edu_dtu_sub: "इलेक्ट्रिकल इंजीनियरिंग में अध्ययनरत",
-                edu_12_title: "कक्षा 12 (PCM) — 90%",
-                edu_12_sub: "Shaheed Bhagat Singh Armed Forces Preparatory School, Jharoda Kalan, Delhi",
-                edu_10_title: "कक्षा 10 — 94%",
-                edu_10_sub: "SCSDV, Sector 9, Rohini, Delhi",
-                students_badge: "क्लासरूम झलकियाँ",
-                students_title: "छात्र गैलरी और क्लासरूम पल",
-                students_subtitle: "MATHARYAN में मेहनत, अभ्यास और सीखने के उत्साह से जुड़े हमारे विद्यार्थी।",
-                add_photo_btn: "+ फोटो जोड़ें",
-                mission_badge: "हमारा उद्देश्य",
-                mission_title: "हर छात्र तक सरल और गुणवत्तापूर्ण शिक्षा पहुँचाना",
-                mission_desc: "किताबों की कमी किसी भी विद्यार्थी की पढ़ाई को रोक न सके—यही MATHARYAN का संकल्प है। हम हिंदी और अंग्रेज़ी दोनों माध्यमों में स्पष्ट नोट्स, अभ्यास प्रश्न और मार्गदर्शन एक ही जगह उपलब्ध कराते हैं।",
-                contact_title: "सवाल पूछें या अध्याय का अनुरोध करें",
-                contact_subtitle: "किसी प्रश्न में कठिनाई हो या किसी अध्याय के नोट्स चाहिए? नीचे अपना संदेश लिखें।",
-                form_name_label: "आपका नाम *",
-                form_class_label: "आपकी कक्षा *",
-                form_q_label: "आपका सवाल या अनुरोध *",
-                form_submit: "संदेश भेजें",
-                form_success_title: "धन्यवाद! आपका संदेश प्राप्त हो गया है।",
-                footer_sub: "कक्षा 6 से 10 (हिंदी एवं अंग्रेज़ी माध्यम) • Mentored by Aryan (DTU)",
-                btn_close: "बंद करें",
-                btn_cancel: "रद्द करें",
-                btn_add_gallery: "गैलरी में जोड़ें",
-                add_modal_title: "नई फोटो जोड़ें",
-                ph_title_label: "शीर्षक / Title *",
-                ph_sub_label: "विवरण / Subtitle *",
-                ph_file_label: "डिवाइस से फोटो चुनें *"
-            },
-            en: {
-                nav_subtitle: "Classes 6–10 • Hindi & English",
-                nav_classes: "Classes",
-                nav_mentor: "About Mentor",
-                nav_students: "Students Gallery",
-                nav_ask: "Ask Doubt",
-                hero_badge: "100% Free • Hindi & English Medium (Classes 6 to 10)",
-                hero_title: 'Never worry about missing books — learn with <span class="text-accent-400">MATHARYAN</span>!',
-                hero_desc: "Free PDF notes, chapter-wise solutions, and video lessons for all 5 subjects (Maths, Science, Social Science, Hindi & English) for Classes 6 to 10.",
-                choose_medium_label: "Choose Your Medium / अपना माध्यम चुनें",
-                hero_cta_classes: "Browse Classes",
-                hero_cta_mentor: "Meet the Mentor (Aryan)",
-                box_classroom: "Aryan Classroom",
-                box_studying: "Students Studying",
-                box_doubt: "Doubt Session",
-                box_achievers: "Achievers Group",
-                stat_classes: "Classes Covered",
-                stat_subjects: "Core Subjects",
-                stat_scores: "Mentor (X & XII)",
-                stat_dtu: "Electrical Engg.",
-                notice_heading: "Notice Board",
-                notice_sub: "Latest Update",
-                notice_text: "Updated PDF notes, solutions, and video lessons for all 5 subjects (Maths, Science, Social Science, Hindi & English) are now available in both Hindi and English!",
-                classes_title: "Choose Your Class & Subject",
-                classes_subtitle: "Explore chapter-wise notes, solutions, and videos for all 5 subjects (Classes 6–10).",
-                search_placeholder: "Search chapter name or number...",
-                no_chapters: "No chapters matched your search.",
-                btn_pdf: "Notes (PDF)",
-                btn_sol: "Solutions",
-                btn_video: "Video",
-                mentor_role: "Founder & Mentor • MATHARYAN",
-                mentor_badge: "About the Mentor — Aryan",
-                mentor_title: "Aryan — DTU Student & Educator",
-                mentor_bio: "Aryan is pursuing Electrical Engineering at Delhi Technological University (DTU). He mentors students across Classes 6 to 10 in both Hindi and English mediums so every learner has access to clear, structured, and free study resources.",
-                edu_dtu_title: "Delhi Technological University (DTU)",
-                edu_dtu_sub: "Pursuing Electrical Engineering",
-                edu_12_title: "Class XII (PCM) — 90%",
-                edu_12_sub: "Shaheed Bhagat Singh Armed Forces Preparatory School, Jharoda Kalan, Delhi",
-                edu_10_title: "Class X — 94%",
-                edu_10_sub: "SCSDV, Sector 9, Rohini, Delhi",
-                students_badge: "Classroom Moments",
-                students_title: "Students Gallery & Classroom Moments",
-                students_subtitle: "Glimpses of regular study sessions, doubt solving, and our dedicated learners at MATHARYAN.",
-                add_photo_btn: "+ Add Photo",
-                mission_badge: "Our Mission",
-                mission_title: "Quality Education Accessible to Every Student",
-                mission_desc: "A lack of printed textbooks should never hold a student back. MATHARYAN brings clear notes, practice solutions, and dedicated mentorship in both Hindi and English into one free hub.",
-                contact_title: "Ask a Doubt or Request a Chapter",
-                contact_subtitle: "Stuck on a question or need notes for a specific chapter? Send a message below.",
-                form_name_label: "Your Name *",
-                form_class_label: "Your Class *",
-                form_q_label: "Your Question / Request *",
-                form_submit: "Submit Request",
-                form_success_title: "Thank you! Your message has been received.",
-                footer_sub: "Classes 6 to 10 (Hindi & English Medium) • Mentored by Aryan (DTU)",
-                btn_close: "Close",
-                btn_cancel: "Cancel",
-                btn_add_gallery: "Add to Gallery",
-                add_modal_title: "Add New Photo",
-                ph_title_label: "Title *",
-                ph_sub_label: "Subtitle *",
-                ph_file_label: "Choose Photo from Device *"
-            }
-        };
-
-        const subjectsMeta = [
-            { id: 'maths', icon: 'fa-calculator', hi: 'गणित', en: 'Maths' },
-            { id: 'science', icon: 'fa-flask', hi: 'विज्ञान', en: 'Science' },
-            { id: 'sst', icon: 'fa-earth-asia', hi: 'सामाजिक विज्ञान', en: 'Social Science' },
-            { id: 'hindi', icon: 'fa-book', hi: 'हिंदी', en: 'Hindi' },
-            { id: 'english', icon: 'fa-font', hi: 'अंग्रेज़ी', en: 'English' }
-        ];
-
-        const studyData = {
-            6: {
-                maths: [
-                    { num: 1, hi: "अपनी संख्याओं की जानकारी", en: "Knowing Our Numbers" },
-                    { num: 2, hi: "पूर्ण संख्याएँ", en: "Whole Numbers" },
-                    { num: 3, hi: "संख्याओं के साथ खेलना", en: "Playing with Numbers" }
-                ],
-                science: [
-                    { num: 1, hi: "भोजन के घटक", en: "Components of Food" },
-                    { num: 2, hi: "वस्तुओं के समूह बनाना", en: "Sorting Materials into Groups" }
-                ],
-                sst: [
-                    { num: 1, hi: "क्या, कब, कहाँ और कैसे?", en: "What, Where, How and When?" },
-                    { num: 2, hi: "सौरमंडल में पृथ्वी", en: "The Earth in the Solar System" }
-                ],
-                hindi: [
-                    { num: 1, hi: "वह चिड़िया जो", en: "Wah Chidiya Jo" },
-                    { num: 2, hi: "बचपन", en: "Bachpan" }
-                ],
-                english: [
-                    { num: 1, hi: "हू डिड पैट्रिक्स होमवर्क?", en: "Who Did Patrick's Homework?" },
-                    { num: 2, hi: "हाउ द डॉग फाउंड हिमसेल्फ अ न्यू मास्टर", en: "How the Dog Found Himself a New Master!" }
-                ]
-            },
-            7: {
-                maths: [
-                    { num: 1, hi: "पूर्णांक", en: "Integers" },
-                    { num: 2, hi: "भिन्न एवं दशमलव", en: "Fractions and Decimals" },
-                    { num: 3, hi: "आँकड़ों का प्रबंधन", en: "Data Handling" }
-                ],
-                science: [
-                    { num: 1, hi: "पादपों में पोषण", en: "Nutrition in Plants" },
-                    { num: 2, hi: "प्राणियों में पोषण", en: "Nutrition in Animals" }
-                ],
-                sst: [
-                    { num: 1, hi: "हज़ार वर्षों के दौरान हुए परिवर्तन", en: "Tracing Changes Through a Thousand Years" },
-                    { num: 2, hi: "पर्यावरण", en: "Environment" }
-                ],
-                hindi: [
-                    { num: 1, hi: "हम पंछी उन्मुक्त गगन के", en: "Hum Panchhi Unmukt Gagan Ke" },
-                    { num: 2, hi: "हिमालय की बेटियाँ", en: "Himalaya Ki Betiyan" }
-                ],
-                english: [
-                    { num: 1, hi: "थ्री क्वेश्चन्स", en: "Three Questions" },
-                    { num: 2, hi: "अ गिफ्ट ऑफ चप्पल्स", en: "A Gift of Chappals" }
-                ]
-            },
-            8: {
-                maths: [
-                    {
-  num: 1,
-  hi: "भिन्न के विविध रूप",
-  en: "Various Forms of Fractions",
-  pdf: "notes/class8-hi-ch1-bhinn.pdf"
-},
-                    { num: 2, hi: "एक चर वाले रैखिक समीकरण", en: "Linear Equations in One Variable" },
-                    { num: 3, hi: "चतुर्भुजों को समझना", en: "Understanding Quadrilaterals" }
-                ],
-                science: [
-                    { num: 1, hi: "फसल उत्पादन एवं प्रबंध", en: "Crop Production and Management" },
-                    { num: 2, hi: "सूक्ष्मजीव: मित्र एवं शत्रु", en: "Microorganisms: Friend and Foe" }
-                ],
-                sst: [
-                    { num: 1, hi: "कैसे, कब और कहाँ", en: "How, When and Where" },
-                    { num: 2, hi: "संसाधन", en: "Resources" }
-                ],
-                hindi: [
-                    { num: 1, hi: "लाख की चूड़ियाँ", en: "Lakh Ki Chudiyan" },
-                    { num: 2, hi: "बस की यात्रा", en: "Bus Ki Yatra" }
-                ],
-                english: [
-                    { num: 1, hi: "द बेस्ट क्रिसमस प्रेज़ेंट इन द वर्ल्ड", en: "The Best Christmas Present in the World" },
-                    { num: 2, hi: "द सुनामी", en: "The Tsunami" }
-                ]
-            },
-            9: {
-                maths: [
-                    { num: 1, hi: "संख्या पद्धति", en: "Number Systems" },
-                    { num: 2, hi: "बहुपद", en: "Polynomials" },
-                    { num: 3, hi: "निर्देशांक ज्यामिति", en: "Coordinate Geometry" }
-                ],
-                science: [
-                    { num: 1, hi: "हमारे आस-पास के पदार्थ", en: "Matter in Our Surroundings" },
-                    { num: 2, hi: "परमाणु एवं अणु", en: "Atoms and Molecules" }
-                ],
-                sst: [
-                    { num: 1, hi: "फ्रांसीसी क्रांति", en: "The French Revolution" },
-                    { num: 2, hi: "भारत: आकार और स्थिति", en: "India: Size and Location" }
-                ],
-                hindi: [
-                    { num: 1, hi: "दो बैलों की कथा", en: "Do Bailon Ki Katha" },
-                    { num: 2, hi: "ल्हासा की ओर", en: "Lhasa Ki Or" }
-                ],
-                english: [
-                    { num: 1, hi: "द फन दे हैड", en: "The Fun They Had" },
-                    { num: 2, hi: "द साउंड ऑफ म्यूज़िक", en: "The Sound of Music" }
-                ]
-            },
-            10: {
-                maths: [
-                    { num: 1, hi: "वास्तविक संख्याएँ", en: "Real Numbers" },
-                    { num: 2, hi: "बहुपद", en: "Polynomials" },
-                    { num: 3, hi: "द्विघात समीकरण", en: "Quadratic Equations" },
-                    { num: 4, hi: "त्रिकोणमिति का परिचय", en: "Introduction to Trigonometry" }
-                ],
-                science: [
-                    { num: 1, hi: "रासायनिक अभिक्रियाएँ एवं समीकरण", en: "Chemical Reactions and Equations" },
-                    { num: 2, hi: "अम्ल, क्षारक एवं लवण", en: "Acids, Bases and Salts" },
-                    { num: 3, hi: "प्रकाश – परावर्तन तथा अपवर्तन", en: "Light – Reflection and Refraction" }
-                ],
-                sst: [
-                    { num: 1, hi: "यूरोप में राष्ट्रवाद का उदय", en: "The Rise of Nationalism in Europe" },
-                    { num: 2, hi: "संसाधन एवं विकास", en: "Resources and Development" }
-                ],
-                hindi: [
-                    { num: 1, hi: "सूरदास के पद", en: "Surdas Ke Pad" },
-                    { num: 2, hi: "नेताजी का चश्मा", en: "Netaji Ka Chashma" }
-                ],
-                english: [
-                    { num: 1, hi: "अ लेटर टू गॉड", en: "A Letter to God" },
-                    { num: 2, hi: "नेल्सन मंडेला: लॉन्ग वॉक टू फ्रीडम", en: "Nelson Mandela: Long Walk to Freedom" }
-                ]
-            }
-        };
-
-        // 4 Labeled Classroom & Student Gallery Photos
-        const galleryItems = [
-            {
-                src: "WhatsApp Image 2025-09-29 at 21.12.46_8ef310be.jpg",
-                titleHi: "आर्यन क्लासरूम",
-                titleEn: "Aryan Classroom",
-                subHi: "नियमित शिक्षण एवं मार्गदर्शन",
-                subEn: "Regular Teaching & Mentorship",
-                fallback: "https://placehold.co/600x400/1e3a8a/fb923c?text=Aryan+Classroom"
-            },
-            {
-                src: "WhatsApp Image 2026-12-11 at 8.14.20 PM.jpeg",
-                titleHi: "छात्र अध्ययन",
-                titleEn: "Students Studying",
-                subHi: "वर्कबुक एवं नोट्स समीक्षा",
-                subEn: "Workbook & Notes Review",
-                fallback: "https://placehold.co/600x400/1d4ed8/ffffff?text=Students+Studying"
-            },
-            {
-                src: "WhatsApp Image 2026-12-11 at 8.14.22 PM.jpeg",
-                titleHi: "डाउट सेशन",
-                titleEn: "Doubt Session",
-                subHi: "कक्षा 6–10 के विद्यार्थी",
-                subEn: "Classes 6–10 Learners",
-                fallback: "https://placehold.co/600x400/1e40af/fb923c?text=Doubt+Session"
-            },
-            {
-                src: "WhatsApp Image 2026-12-12 at 9.21.28 AM.jpeg",
-                titleHi: "अचीवर्स ग्रुप",
-                titleEn: "Achievers Group",
-                subHi: "नियमित उपस्थिति और उत्साह",
-                subEn: "Regular Attendance & Spirit",
-                fallback: "https://placehold.co/600x400/ea580c/ffffff?text=Achievers+Group"
-            }
-        ];
-
-        function setMedium(med) {
-            currentMedium = med;
-            document.documentElement.lang = med;
-            const t = i18n[med];
-
-            document.querySelectorAll('[data-i18n]').forEach(el => {
-                const key = el.getAttribute('data-i18n');
-                if (t[key]) {
-                    if (key === 'hero_title') el.innerHTML = t[key];
-                    else el.textContent = t[key];
-                }
-            });
-
-            document.getElementById('nav-subtitle').textContent = t.nav_subtitle;
-            document.getElementById('chapter-search').placeholder = t.search_placeholder;
-
-            const navHi = document.getElementById('nav-med-hi');
-            const navEn = document.getElementById('nav-med-en');
-            const heroHi = document.getElementById('hero-med-hi');
-            const heroEn = document.getElementById('hero-med-en');
-
-            if (med === 'hi') {
-                navHi.className = "px-2.5 sm:px-3 py-1.5 rounded-lg text-xs font-bold transition-all bg-brand-700 text-white shadow-sm";
-                navEn.className = "px-2.5 sm:px-3 py-1.5 rounded-lg text-xs font-bold transition-all text-slate-600 hover:text-slate-900";
-                heroHi.className = "p-3 sm:p-4 rounded-2xl border-2 transition-all flex items-center justify-center gap-2 font-extrabold text-sm sm:text-base bg-accent-500 border-accent-400 text-white shadow-lg";
-                heroEn.className = "p-3 sm:p-4 rounded-2xl border-2 transition-all flex items-center justify-center gap-2 font-extrabold text-sm sm:text-base bg-white/10 border-white/25 text-white hover:bg-white/20";
-            } else {
-                navEn.className = "px-2.5 sm:px-3 py-1.5 rounded-lg text-xs font-bold transition-all bg-brand-700 text-white shadow-sm";
-                navHi.className = "px-2.5 sm:px-3 py-1.5 rounded-lg text-xs font-bold transition-all text-slate-600 hover:text-slate-900";
-                heroEn.className = "p-3 sm:p-4 rounded-2xl border-2 transition-all flex items-center justify-center gap-2 font-extrabold text-sm sm:text-base bg-accent-500 border-accent-400 text-white shadow-lg";
-                heroHi.className = "p-3 sm:p-4 rounded-2xl border-2 transition-all flex items-center justify-center gap-2 font-extrabold text-sm sm:text-base bg-white/10 border-white/25 text-white hover:bg-white/20";
-            }
-
-            renderClassCards();
-            renderSubjectTabs();
-            renderChapters();
-            renderGallery();
-        }
-
-        function renderClassCards() {
-            const container = document.getElementById('class-selector');
-            container.innerHTML = '';
-            [6, 7, 8, 9, 10].forEach(cls => {
-                const isActive = cls === currentClass;
-                const btn = document.createElement('button');
-                btn.type = 'button';
-                btn.className = `p-4 rounded-2xl border-2 text-center transition-all focus:outline-none ${
-                    isActive
-                        ? 'bg-brand-800 border-brand-800 text-white shadow-lg scale-[1.02]'
-                        : 'bg-white border-slate-200 text-slate-800 hover:border-brand-400 hover:bg-brand-50'
-                }`;
-                const mainLabel = currentMedium === 'hi' ? `कक्षा ${cls}` : `Class ${cls}`;
-                const subLabel = currentMedium === 'hi' ? `Class ${cls}` : `कक्षा ${cls}`;
-                btn.innerHTML = `
-                    <div class="text-xs font-bold ${isActive ? 'text-accent-400' : 'text-slate-500'}">${subLabel}</div>
-                    <div class="text-xl sm:text-2xl font-extrabold mt-0.5">${mainLabel}</div>
-                    <div class="text-[11px] mt-1 font-medium ${isActive ? 'text-blue-200' : 'text-slate-500'}">${currentMedium === 'hi' ? '5 विषय' : '5 Subjects'}</div>
-                `;
-                btn.addEventListener('click', () => {
-                    currentClass = cls;
-                    searchQuery = '';
-                    document.getElementById('chapter-search').value = '';
-                    renderClassCards();
-                    renderChapters();
-                });
-                container.appendChild(btn);
-            });
-        }
-
-        function renderSubjectTabs() {
-            const bar = document.getElementById('subject-tabs');
-            bar.innerHTML = '';
-            subjectsMeta.forEach(subj => {
-                const isActive = subj.id === currentSubject;
-                const btn = document.createElement('button');
-                btn.type = 'button';
-                btn.className = `shrink-0 px-4 py-2.5 rounded-xl text-sm font-bold transition-all flex items-center gap-2 border ${
-                    isActive
-                        ? 'bg-accent-500 text-white border-accent-500 shadow-sm'
-                        : 'bg-white text-slate-700 border-slate-200 hover:border-brand-300 hover:bg-brand-50'
-                }`;
-                btn.innerHTML = `<i class="fa-solid ${subj.icon}"></i><span>${subj[currentMedium]}</span>`;
-                btn.addEventListener('click', () => {
-                    currentSubject = subj.id;
-                    renderSubjectTabs();
-                    renderChapters();
-                });
-                bar.appendChild(btn);
-            });
-        }
-
-        function renderChapters() {
-            const listEl = document.getElementById('chapter-list');
-            const subjMeta = subjectsMeta.find(s => s.id === currentSubject);
-            const clsLabel = currentMedium === 'hi' ? `कक्षा ${currentClass}` : `Class ${currentClass}`;
-            const medLabel = currentMedium === 'hi' ? 'हिन्दी माध्यम' : 'English Medium';
-
-            document.getElementById('active-class-badge').textContent = clsLabel;
-            document.getElementById('active-medium-badge').textContent = medLabel;
-            document.getElementById('active-class-title').textContent = `${clsLabel} — ${subjMeta[currentMedium]}`;
-
-            const rawChapters = studyData[currentClass][currentSubject] || [];
-            const chapters = rawChapters.filter(ch => {
-                if (!searchQuery.trim()) return true;
-                const q = searchQuery.toLowerCase();
-                return ch.hi.toLowerCase().includes(q) || ch.en.toLowerCase().includes(q) || String(ch.num).includes(q);
-            });
-
-            listEl.innerHTML = '';
-            const t = i18n[currentMedium];
-            if (chapters.length === 0) {
-                listEl.innerHTML = `<div class="text-center py-10 text-slate-500 font-semibold">${t.no_chapters}</div>`;
-                return;
-            }
-
-            chapters.forEach(ch => {
-                const chPrefix = currentMedium === 'hi' ? `अध्याय ${ch.num}` : `Chapter ${ch.num}`;
-                const row = document.createElement('div');
-                row.className = "flex flex-col lg:flex-row lg:items-center justify-between gap-4 p-4 sm:p-5 rounded-2xl border border-slate-200 bg-slate-50/60 hover:bg-white hover:border-brand-300 hover:shadow-sm transition-all";
-                row.innerHTML = `
-                    <div class="flex items-start sm:items-center gap-3.5">
-                        <div class="w-10 h-10 rounded-xl bg-brand-100 text-brand-800 font-extrabold flex items-center justify-center shrink-0 text-sm">${ch.num}</div>
-                        <div>
-                            <div class="text-xs font-bold text-slate-500">${chPrefix} • ${clsLabel}</div>
-                            <h4 class="text-base sm:text-lg font-bold text-slate-900">${ch[currentMedium]}</h4>
-                        </div>
-                    </div>
-                    <div class="grid grid-cols-3 sm:flex items-center gap-2 shrink-0">
-                        <button type="button" data-type="pdf" class="res-btn px-3 sm:px-4 py-2.5 rounded-xl bg-white border border-rose-200 text-rose-700 hover:bg-rose-600 hover:text-white text-xs sm:text-sm font-bold transition-colors flex items-center justify-center gap-1.5 shadow-sm">
-                            <i class="fa-solid fa-file-pdf"></i><span>${t.btn_pdf}</span>
-                        </button>
-                        <button type="button" data-type="sol" class="res-btn px-3 sm:px-4 py-2.5 rounded-xl bg-white border border-emerald-200 text-emerald-700 hover:bg-emerald-600 hover:text-white text-xs sm:text-sm font-bold transition-colors flex items-center justify-center gap-1.5 shadow-sm">
-                            <i class="fa-solid fa-book-open-reader"></i><span>${t.btn_sol}</span>
-                        </button>
-                        <button type="button" data-type="video" class="res-btn px-3 sm:px-4 py-2.5 rounded-xl bg-white border border-brand-200 text-brand-700 hover:bg-brand-700 hover:text-white text-xs sm:text-sm font-bold transition-colors flex items-center justify-center gap-1.5 shadow-sm">
-                            <i class="fa-solid fa-circle-play"></i><span>${t.btn_video}</span>
-                        </button>
-                    </div>
-                `;
-                row.querySelectorAll('.res-btn').forEach(btn => {
-                    btn.addEventListener('click', () => openResourceModal(ch, btn.dataset.type));
-                });
-                listEl.appendChild(row);
-            });
-        }
-
-        function renderGallery() {
-            const grid = document.getElementById('students-grid');
-            grid.innerHTML = '';
-            galleryItems.forEach(item => {
-                const title = currentMedium === 'hi' ? item.titleHi : item.titleEn;
-                const sub = currentMedium === 'hi' ? item.subHi : item.subEn;
-                const card = document.createElement('div');
-                card.className = "bg-white rounded-3xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-md transition-all flex flex-col";
-                card.innerHTML = `
-                    <div class="relative aspect-[4/3] bg-slate-100 overflow-hidden">
-                        <img src="${item.src}" alt="${title}" onerror="this.src='${item.fallback}'" class="w-full h-full object-cover hover:scale-105 transition-transform duration-300">
-                    </div>
-                    <div class="p-5">
-                        <h3 class="text-lg font-extrabold text-brand-900">${title}</h3>
-                        <p class="text-sm text-slate-600 mt-1">${sub}</p>
-                    </div>
-                `;
-                grid.appendChild(card);
-            });
-        }
-
-        // Resource Modal
-        const modal = document.getElementById('resource-modal');
-        function openResourceModal(ch, type) {
-            const subjMeta = subjectsMeta.find(s => s.id === currentSubject);
-            const clsLabel = currentMedium === 'hi' ? `कक्षा ${currentClass}` : `Class ${currentClass}`;
-            document.getElementById('modal-class-badge').textContent = `${clsLabel} • ${subjMeta[currentMedium]}`;
-            document.getElementById('modal-chapter-title').textContent = `${currentMedium === 'hi' ? 'अध्याय' : 'Chapter'} ${ch.num}: ${ch[currentMedium]}`;
-
-            const icon = document.getElementById('modal-icon');
-            const title = document.getElementById('modal-type-title');
-            const preview = document.getElementById('modal-preview-box');
-            const actionText = document.getElementById('modal-action-text');
-            const pdfWrap = document.getElementById('modal-pdf-viewer-wrap');
-const pdfIframe = document.getElementById('modal-pdf-iframe');
-const actionLink = document.getElementById('modal-action-link');
-const resourceUrl = (ch && ch[type]) ? ch[type].trim() : '';
-
-if (type === 'pdf') {
-    icon.className = "fa-solid fa-file-pdf text-rose-400 text-xl";
-    title.textContent = currentMedium === 'hi' ? "नोट्स (PDF) पूर्वावलोकन" : "Notes (PDF) Preview";
-    preview.textContent = resourceUrl
-        ? (currentMedium === 'hi' ? `PDF तैयार है (${resourceUrl})।` : `PDF is ready (${resourceUrl}).`)
-        : (currentMedium === 'hi' ? "इस अध्याय के नोट्स PDF अभी अपलोड नहीं हुए हैं।" : "PDF notes are not linked yet.");
-    actionText.textContent = resourceUrl
-        ? (currentMedium === 'hi' ? "PDF खोलें" : "Open PDF")
-        : (currentMedium === 'hi' ? "जल्द आ रहा है" : "Coming Soon");
-} else if (type === 'sol') {
-    icon.className = "fa-solid fa-book-open-reader text-emerald-400 text-xl";
-    title.textContent = currentMedium === 'hi' ? "अध्याय-वार हल (Solutions)" : "Chapter Solutions";
-    preview.textContent = resourceUrl
-        ? (currentMedium === 'hi' ? "इस अध्याय के हल उपलब्ध हैं।" : "Solutions are available.")
-        : (currentMedium === 'hi' ? "NCERT प्रश्नावली के हल जल्द ही जोड़े जाएंगे।" : "Solutions coming soon.");
-    actionText.textContent = resourceUrl
-        ? (currentMedium === 'hi' ? "हल देखें" : "View Solutions")
-        : (currentMedium === 'hi' ? "जल्द आ रहा है" : "Coming Soon");
-} else {
-    icon.className = "fa-solid fa-circle-play text-accent-400 text-xl";
-    title.textContent = currentMedium === 'hi' ? "वीडियो क्लास" : "Video Lesson";
-    preview.textContent = resourceUrl
-        ? (currentMedium === 'hi' ? "वीडियो लेक्चर लिंक तैयार है।" : "Video link is ready.")
-        : (currentMedium === 'hi' ? "वीडियो लिंक जल्द ही जोड़ा जाएगा।" : "Video coming soon.");
-    actionText.textContent = resourceUrl
-        ? (currentMedium === 'hi' ? "वीडियो चलाएं" : "Play Video")
-        : (currentMedium === 'hi' ? "जल्द आ रहा है" : "Coming Soon");
-}
-
-if (pdfWrap && pdfIframe) {
-    if (type === 'pdf' && resourceUrl) {
-        pdfIframe.src = resourceUrl;
-        pdfWrap.classList.remove('hidden');
-    } else {
-        pdfIframe.src = '';
-        pdfWrap.classList.add('hidden');
-    }
-}
-
-if (actionLink) {
-    if (resourceUrl) {
-        actionLink.href = resourceUrl;
-        actionLink.classList.remove('opacity-50', 'pointer-events-none');
-    } else {
-        actionLink.href = '#classes';
-        actionLink.classList.add('opacity-50', 'pointer-events-none');
-    }
-}
-
-           
-            } else if (type === 'sol') {
-                icon.className = "fa-solid fa-book-open-reader text-emerald-400 text-xl";
-                title.textContent = currentMedium === 'hi' ? "अध्याय-वार हल (Solutions)" : "Chapter Solutions";
-                preview.textContent = currentMedium === 'hi'
-                    ? "NCERT प्रश्नावली के सभी प्रश्नों के स्टेप-बाय-स्टेप आसान हल।"
-                    : "Step-by-step solved answers for all NCERT textbook exercises.";
-                actionText.textContent = currentMedium === 'hi' ? "हल देखें" : "View Solutions";
-            } else {
-                icon.className = "fa-solid fa-circle-play text-accent-400 text-xl";
-                title.textContent = currentMedium === 'hi' ? "वीडियो क्लास" : "Video Lesson";
-                preview.textContent = currentMedium === 'hi'
-                    ? "यहाँ आप अपना YouTube वीडियो लेक्चर लिंक जोड़ सकते हैं।"
-                    : "Connect your YouTube video lecture link here so students can watch directly.";
-                actionText.textContent = currentMedium === 'hi' ? "वीडियो चलाएं" : "Play Video";
-            }
-
-            document.getElementById('modal-teacher-tip').textContent = currentMedium === 'hi'
-                ? "मेंटर नोट: असली Google Drive या YouTube लिंक जोड़ने के लिए studyData के अंदर लिंक अपडेट करें।"
-                : "Mentor Tip: Replace this placeholder with your real Google Drive PDF or YouTube URL inside studyData.";
-            modal.classList.remove('hidden');
-        }
-
-        // Event Listeners
-        document.getElementById('nav-med-hi').addEventListener('click', () => setMedium('hi'));
-        document.getElementById('nav-med-en').addEventListener('click', () => setMedium('en'));
-        document.getElementById('hero-med-hi').addEventListener('click', () => setMedium('hi'));
-        document.getElementById('hero-med-en').addEventListener('click', () => setMedium('en'));
-        document.getElementById('chapter-search').addEventListener('input', (e) => {
-            searchQuery = e.target.value;
-            renderChapters();
-        });
-        document.getElementById('modal-close-btn').addEventListener('click', () => modal.classList.add('hidden'));
-        document.getElementById('modal-ok-btn').addEventListener('click', () => modal.classList.add('hidden'));
-        modal.addEventListener('click', (e) => { if (e.target === modal) modal.classList.add('hidden'); });
-
-        const mobileMenu = document.getElementById('mobile-menu');
-        document.getElementById('mobile-menu-btn').addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
-        document.querySelectorAll('.mobile-nav-link').forEach(l => l.addEventListener('click', () => mobileMenu.classList.add('hidden')));
-
-        // Add Photo Modal Logic
-        const addPhotoModal = document.getElementById('add-photo-modal');
-        document.getElementById('open-add-photo-btn').addEventListener('click', () => addPhotoModal.classList.remove('hidden'));
-        document.getElementById('add-photo-close').addEventListener('click', () => addPhotoModal.classList.add('hidden'));
-        document.getElementById('add-photo-cancel').addEventListener('click', () => addPhotoModal.classList.add('hidden'));
-        document.getElementById('add-photo-form').addEventListener('submit', (e) => {
-            e.preventDefault();
-            const title = document.getElementById('new-ph-title').value.trim();
-            const sub = document.getElementById('new-ph-sub').value.trim();
-            const fileInput = document.getElementById('new-ph-file');
-            if (fileInput.files && fileInput.files[0]) {
-                const reader = new FileReader();
-                reader.onload = (ev) => {
-                    galleryItems.unshift({
-                        src: ev.target.result,
-                        titleHi: title,
-                        titleEn: title,
-                        subHi: sub,
-                        subEn: sub,
-                        fallback: "https://placehold.co/600x400/1e3a8a/fb923c?text=MATHARYAN"
-                    });
-                    renderGallery();
-                    addPhotoModal.classList.add('hidden');
-                    e.target.reset();
-                };
-                reader.readAsDataURL(fileInput.files[0]);
-            }
-        });
-
-        // Doubt Form
-        document.getElementById('doubt-form').addEventListener('submit', (e) => {
-            e.preventDefault();
-            const name = document.getElementById('student-name').value.trim();
-            const cls = document.getElementById('student-class').value;
-            const successBox = document.getElementById('doubt-success');
-            document.getElementById('doubt-success-text').textContent = currentMedium === 'hi'
-                ? `धन्यवाद ${name} (${cls})! आपका सवाल सुरक्षित रूप से दर्ज कर लिया गया है।`
-                : `Thank you ${name} (${cls})! Your question has been received.`;
-            successBox.classList.remove('hidden');
-            e.target.reset();
-        });
-
-        // Initial Render
-        setMedium('hi');
-    </script>
-</body>
-</html>
+                <div class="p-3.5 rounded-xl
