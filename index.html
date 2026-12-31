@@ -104,16 +104,32 @@
                 </nav>
 
                 <div class="flex items-center gap-2">
-                    <div class="inline-flex bg-slate-100 p-1 rounded-xl border border-slate-200" role="group" aria-label="Language Toggle">
-                        <button id="nav-med-hi" type="button" class="px-2.5 sm:px-3 py-1.5 rounded-lg text-xs font-bold transition-all bg-brand-700 text-white shadow-sm">हिंदी</button>
-                        <button id="nav-med-en" type="button" class="px-2.5 sm:px-3 py-1.5 rounded-lg text-xs font-bold transition-all text-slate-600 hover:text-slate-900">EN</button>
-                        <select id="theme-mode-select" aria-label="Theme Mode"
-  class="px-2.5 py-2 rounded-xl text-xs font-bold border border-slate-300 bg-white text-slate-800 focus:ring-2 focus:ring-brand-500 focus:outline-none">
-  <option value="light">Light</option>
-  <option value="grey">Grey</option>
-  <option value="aryan">Aryan Sir (Dark)</option>
+                    
 </select>
                     </div>
+                <div class="flex items-center gap-2">
+    <!-- Language Toggle (sirf Hindi aur EN) -->
+    <div class="inline-flex bg-slate-100 p-1 rounded-xl border border-slate-200" role="group" aria-label="Language Toggle">
+        <button id="nav-med-hi" type="button" class="px-2.5 sm:px-3 py-1.5 rounded-lg text-xs font-bold transition-all bg-brand-700 text-white shadow-sm">हिंदी</button>
+        <button id="nav-med-en" type="button" class="px-2.5 sm:px-3 py-1.5 rounded-lg text-xs font-bold transition-all text-slate-600 hover:text-slate-900">EN</button>
+    </div>
+
+    <!-- Theme Mode Dropdown (bilkul alag) -->
+    <select id="theme-mode-select" aria-label="Theme Mode"
+        class="px-2.5 py-2 rounded-xl text-xs font-bold border border-slate-300 bg-white text-slate-800 max-w-[110px] sm:max-w-none focus:ring-2 focus:ring-brand-500 focus:outline-none">
+        <option value="light">Light</option>
+        <option value="grey">Grey</option>
+        <option value="aryan">Aryan Sir (Dark)</option>
+    </select>
+
+    <a href="#contact" class="hidden sm:inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-accent-500 text-white hover:bg-accent-600 shadow-sm transition-colors">
+        <i class="fa-regular fa-comment-dots"></i>
+        <span data-i18n="nav_ask">सवाल पूछें</span>
+    </a>
+    <button id="mobile-menu-btn" type="button" aria-label="Toggle Menu" class="lg:hidden p-2 rounded-xl text-slate-700 hover:bg-slate-100 focus:outline-none">
+        <i class="fa-solid fa-bars text-xl"></i>
+    </button>
+</div>
                     <a href="#contact" class="hidden sm:inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-accent-500 text-white hover:bg-accent-600 shadow-sm transition-colors">
                         <i class="fa-regular fa-comment-dots"></i>
                         <span data-i18n="nav_ask">सवाल पूछें</span>
@@ -1010,7 +1026,22 @@ if (type === 'pdf') {
             successBox.classList.remove('hidden');
             e.target.reset();
         });
+const themeSelect = document.getElementById('theme-mode-select');
 
+        function applyThemeMode(mode) {
+            const htmlEl = document.documentElement;
+            htmlEl.classList.remove('theme-grey', 'theme-aryan');
+            if (mode === 'grey') htmlEl.classList.add('theme-grey');
+            if (mode === 'aryan') htmlEl.classList.add('theme-aryan');
+            localStorage.setItem('matharyan_theme', mode || 'light');
+            if (themeSelect) themeSelect.value = mode || 'light';
+        }
+
+        if (themeSelect) {
+            themeSelect.addEventListener('change', (e) => applyThemeMode(e.target.value));
+        }
+
+        applyThemeMode(localStorage.getItem('matharyan_theme') || 'light');
         setMedium('hi');
     </script>
 </body>
