@@ -578,7 +578,9 @@
                         en: "Various Forms of Fractions",
                         pdf: "notes/class8-hi-ch1-bhinn.pdf"
                     },
-                    { num: 2, hi: "एक चर वाले रैखिक समीकरण", en: "Linear Equations in One Variable" },
+                    { num: 2, hi: "एक चर वाले रैखिक समीकरण", en: "Linear Equations in One Variable",
+                    pdfhi: "https://drive.google.com/file/d/1GQ12lrhNMeJRP0GzjJp2sWmfUJxS-EJr/preview",
+                    pdfen: "jald hi aa rahi hai wait karo bas"},
                     { num: 3, hi: "चतुर्भुजों को समझना", en: "Understanding Quadrilaterals" }
                 ],
                 science: [
@@ -842,7 +844,15 @@
             const actionLink = document.getElementById('modal-action-link');
             const pdfWrap = document.getElementById('modal-pdf-viewer-wrap');
             const pdfIframe = document.getElementById('modal-pdf-iframe');
-            const resourceUrl = (ch && ch[type]) ? ch[type].trim() : '';
+            let resourceUrl = '';
+if (type === 'pdf') {
+    const rawPdf = currentMedium === 'hi'
+        ? (ch.pdfHi || ch.pdf)
+        : (ch.pdfEn || ch.pdf);
+    resourceUrl = rawPdf ? rawPdf.trim() : '';
+} else if (ch && ch[type]) {
+    resourceUrl = ch[type].trim()
+};
 
             if (type === 'pdf') {
                 icon.className = "fa-solid fa-file-pdf text-rose-400 text-xl";
