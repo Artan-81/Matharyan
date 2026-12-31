@@ -40,6 +40,45 @@
             }
         }
     </script>
+    <style>
+  html.theme-grey body { background-color: #cbd5e1 !important; color: #0f172a !important; }
+  html.theme-grey header,
+  html.theme-grey #mobile-menu,
+  html.theme-grey section.bg-white,
+  html.theme-grey .bg-white,
+  html.theme-grey #resource-modal > div,
+  html.theme-grey #add-photo-modal > div {
+    background-color: #e2e8f0 !important;
+    color: #0f172a !important;
+    border-color: #94a3b8 !important;
+  }
+
+  html.theme-aryan body { background-color: #090d16 !important; color: #e2e8f0 !important; }
+  html.theme-aryan header,
+  html.theme-aryan #mobile-menu,
+  html.theme-aryan .bg-white,
+  html.theme-aryan #resource-modal > div,
+  html.theme-aryan #add-photo-modal > div {
+    background-color: #111827 !important;
+    color: #f1f5f9 !important;
+    border-color: #1f2937 !important;
+  }
+  html.theme-aryan .text-slate-900,
+  html.theme-aryan .text-slate-800,
+  html.theme-aryan .text-brand-900 { color: #f8fafc !important; }
+  html.theme-aryan .text-slate-700,
+  html.theme-aryan .text-slate-600 { color: #cbd5e1 !important; }
+  html.theme-aryan .bg-slate-50,
+  html.theme-aryan .bg-slate-50\/60,
+  html.theme-aryan .bg-slate-100 { background-color: #1e293b !important; color: #e2e8f0 !important; }
+  html.theme-aryan input,
+  html.theme-aryan select,
+  html.theme-aryan textarea {
+    background-color: #0f172a !important;
+    color: #f8fafc !important;
+    border-color: #334155 !important;
+  }
+</style>
 </head>
 <body class="bg-slate-50 text-slate-800 antialiased selection:bg-brand-100 selection:text-brand-900">
 
@@ -68,6 +107,12 @@
                     <div class="inline-flex bg-slate-100 p-1 rounded-xl border border-slate-200" role="group" aria-label="Language Toggle">
                         <button id="nav-med-hi" type="button" class="px-2.5 sm:px-3 py-1.5 rounded-lg text-xs font-bold transition-all bg-brand-700 text-white shadow-sm">हिंदी</button>
                         <button id="nav-med-en" type="button" class="px-2.5 sm:px-3 py-1.5 rounded-lg text-xs font-bold transition-all text-slate-600 hover:text-slate-900">EN</button>
+                        <select id="theme-mode-select" aria-label="Theme Mode"
+  class="px-2.5 py-2 rounded-xl text-xs font-bold border border-slate-300 bg-white text-slate-800 focus:ring-2 focus:ring-brand-500 focus:outline-none">
+  <option value="light">Light</option>
+  <option value="grey">Grey</option>
+  <option value="aryan">Aryan Sir (Dark)</option>
+</select>
                     </div>
                     <a href="#contact" class="hidden sm:inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-accent-500 text-white hover:bg-accent-600 shadow-sm transition-colors">
                         <i class="fa-regular fa-comment-dots"></i>
